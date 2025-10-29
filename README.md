@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project implements a distributed **Emergency Service subscription platform** that enables users to report and receive updates about various emergency topics such as fire, police, and medical incidents.
+This project implements an **Emergency Service subscription platform** that enables users to report and receive updates about various emergency topics such as fire, police, and medical incidents.
 
 The system is composed of a **Java-based server** and a **C++ client**, communicating through the **STOMP (Simple Text Oriented Messaging Protocol)**.
 It supports both **Thread-Per-Client (TPC)** and **Reactor** server models for efficient, scalable communication management.
